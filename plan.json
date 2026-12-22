@@ -1,0 +1,434 @@
+{
+  "cast": {
+    "leo": "rip",
+    "tim": "ben",
+    "teacher": "teacher",
+    "mia": "mia",
+    "jax": "jax"
+  },
+  "beats": [
+    {
+      "text": "In this town, one magic camera teleports you inside any old photo.",
+      "set": "driveway",
+      "place": {
+        "leo": [-7, 0.5, -90]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w11"},
+        {"who": "leo", "do": "run", "to": [0, 0.5], "at": 0},
+        {"who": "leo", "do": "face", "face": "shock", "at": "w6"}
+      ],
+      "sfx": [["sparkle", "w0", 0.6]],
+      "life": [2, 1]
+    },
+    {
+      "text": "If you stare at a picture and click, you vanish there.",
+      "set": "bedroom",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w7"},
+        {"who": "leo", "do": "face", "face": "smug", "at": 0},
+        {"who": "leo", "do": "hide", "at": "w8"}
+      ],
+      "sfx": [["sparkle", "w7", 0.6]],
+      "life": [0, 0]
+    },
+    {
+      "text": "My friend Tim clicked a beach photo and dropped in sand.",
+      "set": "playground",
+      "place": {
+        "tim": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "tim", "do": "hold", "item": "camera", "at": 0, "until": "w5"},
+        {"who": "tim", "do": "fall", "at": "w6"},
+        {"who": "tim", "do": "face", "face": "shock", "at": "w6"}
+      ],
+      "sfx": [["thud", "w6", 0.6]],
+      "life": [1, 0]
+    },
+    {
+      "text": "My teacher clicked the North Pole and froze into an icicle.",
+      "set": "north_pole",
+      "place": {
+        "teacher": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "teacher", "do": "face", "face": "shock", "at": 0},
+        {"who": "teacher", "do": "shock", "at": "w4"}
+      ],
+      "sfx": [["sparkle", "w4", 0.5]],
+      "life": [2, 1]
+    },
+    {
+      "text": "Only one magic camera exists in town, and I found it.",
+      "set": "school_front",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w10"},
+        {"who": "leo", "do": "face", "face": "joy", "at": "w4"},
+        {"who": "leo", "do": "jump", "at": "w8"}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": -15, "at": 0},
+        {"on": "leo", "size": "medium", "height": "chest", "az": 15, "at": "w6"}
+      ],
+      "bus": "w2",
+      "life": [1, 0]
+    },
+    {
+      "text": "The catch is you can only jump somewhere in a photo.",
+      "set": "school_hall",
+      "place": {
+        "leo": [-1.5, 0.5, 20]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w10"},
+        {"who": "leo", "do": "face", "face": "smug", "at": 0},
+        {"who": "leo", "do": "point", "xy": [2, 0.5], "at": "w4"},
+        {"who": "leo", "do": "jump", "at": "w6"}
+      ],
+      "life": [2, 0]
+    },
+    {
+      "text": "And if the photo rips, you stay trapped forever.",
+      "set": "baseplate_night",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w5"},
+        {"who": "leo", "do": "face", "face": "cry", "at": 0},
+        {"who": "leo", "do": "shock", "at": "w4"}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": 10, "at": 0},
+        {"on": "leo", "size": "close", "height": "chest", "az": -15, "at": "w4"}
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "I had one dream: get a picture with my crush, Mia.",
+      "set": "school_hall",
+      "place": {
+        "leo": [-2.5, 0.5, 25],
+        "mia": [2.5, 0.5, -25]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w8"},
+        {"who": "leo", "do": "face", "face": "love", "at": 0},
+        {"who": "mia", "do": "face", "face": "happy", "at": 0},
+        {"who": "mia", "do": "wave", "at": "w7"}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": 20, "at": 0},
+        {"on": "mia", "size": "medium", "height": "chest", "az": -20, "at": "w6"}
+      ],
+      "life": [2, 0]
+    },
+    {
+      "text": "Every day at school, Mia walked right past me without looking.",
+      "set": "school_hall",
+      "place": {
+        "leo": [-1.5, -1.5, 0],
+        "mia": [6, 2.5, 90]
+      },
+      "do": [
+        {"who": "leo", "do": "face", "face": "sad", "at": 0},
+        {"who": "mia", "do": "walk", "to": [-6, 2.5], "at": 0}
+      ],
+      "shots": [
+        {"on": "leo", "size": "wide", "height": "chest", "az": 10, "at": 0}
+      ],
+      "life": [2, 0]
+    },
+    {
+      "text": "She was way out of my league.",
+      "set": "school_hall",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "face", "face": "dizzy", "at": 0}
+      ],
+      "life": [2, 0]
+    },
+    {
+      "text": "Then the school bully, Jax, grabbed the camera from my hands.",
+      "set": "school_front",
+      "place": {
+        "leo": [-2.0, 0.5, 35],
+        "jax": [2.2, 0.5, -35]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w4"},
+        {"who": "jax", "do": "walk", "to": [1.2, 0.5], "at": 0},
+        {"who": "leo", "do": "give", "to": "jax", "item": "camera", "at": "w5"},
+        {"who": "leo", "do": "shock", "at": "w7"}
+      ],
+      "shots": [
+        {"on": {"x": 0.0, "y": 0.5, "yaw": 0}, "size": "wide", "height": "chest", "az": 0, "at": 0}
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "He laughed and snapped a photo of Mia at the park.",
+      "set": "park",
+      "place": {
+        "jax": [-2.5, 0.5, 25],
+        "mia": [2.5, 0.5, -25]
+      },
+      "do": [
+        {"who": "jax", "do": "hold", "item": "camera", "at": 0, "until": "w10"},
+        {"who": "jax", "do": "face", "face": "joy", "at": 0},
+        {"who": "mia", "do": "shock", "at": "w5"}
+      ],
+      "shots": [
+        {"on": "jax", "size": "medium", "height": "chest", "az": 15, "at": 0},
+        {"on": "mia", "size": "medium", "height": "chest", "az": -15, "at": "w5"}
+      ],
+      "sfx": [["sparkle", "w4", 0.6]],
+      "life": [1, 0]
+    },
+    {
+      "text": "He locked the park gate and threw the key away.",
+      "set": "park",
+      "place": {
+        "jax": [-2.5, 0.5, 25],
+        "mia": [3.0, 0.5, -25]
+      },
+      "props": [
+        {"prop": "maze_door", "pos": [0, -3, 0], "yaw": 0}
+      ],
+      "do": [
+        {"who": "jax", "do": "face", "face": "smug", "at": 0},
+        {"who": "jax", "do": "wave", "at": "w6"},
+        {"who": "mia", "do": "face", "face": "worried", "at": "w4"}
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "\"No more photos for you, loser,\" Jax yelled.",
+      "set": "park",
+      "place": {
+        "jax": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "jax", "do": "hold", "item": "camera", "at": 0, "until": "w6"},
+        {"who": "jax", "do": "face", "face": "angry", "at": 0},
+        {"who": "jax", "do": "point", "xy": [0, 4], "at": "w1"}
+      ],
+      "shots": [
+        {"on": "jax", "size": "medium", "height": "chest", "az": 10, "at": 0},
+        {"on": "jax", "size": "close", "height": "chest", "az": -15, "at": "w4"}
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "Mia was stuck in the rain, shivering all alone.",
+      "set": "park",
+      "place": {
+        "mia": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "mia", "do": "face", "face": "cry", "at": 0}
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "Jax aimed the camera to send me to the North Pole.",
+      "set": "school_front",
+      "place": {
+        "jax": [-2.2, 0.5, 35],
+        "leo": [2.2, 0.5, -35]
+      },
+      "do": [
+        {"who": "jax", "do": "hold", "item": "camera", "at": 0, "until": "w10"},
+        {"who": "jax", "do": "face", "face": "evil", "at": 0},
+        {"who": "leo", "do": "face", "face": "worried", "at": "w3"}
+      ],
+      "shots": [
+        {"on": {"x": 0.0, "y": 0.5, "yaw": 0}, "size": "wide", "height": "chest", "az": 0, "at": 0}
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "That's when I remembered the second rule.",
+      "set": "school_front",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "face", "face": "shock", "at": 0},
+        {"who": "leo", "do": "face", "face": "smug", "at": "w4"}
+      ],
+      "sfx": [["ding", "w4", 0.6]],
+      "life": [1, 0]
+    },
+    {
+      "text": "You don't need to hold the camera\u2014just touch any old photo.",
+      "set": "school_front",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w5"},
+        {"who": "leo", "do": "face", "face": "smug", "at": 0},
+        {"who": "leo", "do": "point", "xy": [0, 4], "at": "w6"}
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "I pulled out my pocket photo of the park bench.",
+      "set": "park",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w4"},
+        {"who": "leo", "do": "hold", "item": "ticket", "at": "w5", "until": "w9"},
+        {"who": "leo", "do": "face", "face": "happy", "at": "w3"}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": -20, "at": 0},
+        {"on": "leo", "size": "medium", "height": "chest", "az": 15, "at": "w5"}
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "I thought of Mia and tapped it hard.",
+      "set": "school_front",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "ticket", "at": 0, "until": "w6"},
+        {"who": "leo", "do": "hide", "at": "w7"}
+      ],
+      "sfx": [["sparkle", "w5", 0.6]],
+      "life": [0, 0]
+    },
+    {
+      "text": "Flash!",
+      "set": "park",
+      "place": {
+        "leo": [-2.5, 0.5, 25],
+        "mia": [2.5, 0.5, -25]
+      },
+      "do": [
+        {"who": "leo", "do": "jump", "at": 0},
+        {"who": "mia", "do": "shock", "at": 0}
+      ],
+      "sfx": [["sparkle", "w0", 0.7]],
+      "life": [1, 0]
+    },
+    {
+      "text": "I teleported right beside Mia in the park.",
+      "set": "park",
+      "place": {
+        "leo": [-2.2, 0.5, 25],
+        "mia": [2.2, 0.5, -25]
+      },
+      "do": [
+        {"who": "leo", "do": "face", "face": "joy", "at": 0},
+        {"who": "mia", "do": "face", "face": "joy", "at": 0}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": 20, "at": 0},
+        {"on": "mia", "size": "medium", "height": "chest", "az": -20, "at": "w4"}
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "Jax's jaw dropped as the camera flew out of his hands.",
+      "set": "park",
+      "place": {
+        "leo": [-2.5, 0.5, 25],
+        "jax": [2.5, 0.5, -25]
+      },
+      "do": [
+        {"who": "jax", "do": "hold", "item": "camera", "at": 0, "until": "w4"},
+        {"who": "jax", "do": "shock", "at": 0},
+        {"who": "jax", "do": "fly", "h": 1.8, "dur": 0.6, "at": "w5"},
+        {"who": "jax", "do": "give", "to": "leo", "item": "camera", "at": "w6"}
+      ],
+      "shots": [
+        {"on": {"x": 0.0, "y": 0.5, "yaw": 0}, "size": "wide", "height": "chest", "az": 0, "at": 0}
+      ],
+      "sfx": [["boing", "w5", 0.6]],
+      "life": [1, 0]
+    },
+    {
+      "text": "It landed right in mine.",
+      "set": "park",
+      "place": {
+        "leo": [0, 0.5, 0]
+      },
+      "do": [
+        {"who": "leo", "do": "land", "at": 0},
+        {"who": "leo", "do": "hold", "item": "camera", "at": "w2", "until": "w4"},
+        {"who": "leo", "do": "face", "face": "joy", "at": "w2"}
+      ],
+      "sfx": [["ding", "w2", 0.6]],
+      "life": [1, 0]
+    },
+    {
+      "text": "Mia smiled, hugged me tight, and kissed my cheek.",
+      "set": "park",
+      "place": {
+        "leo": [-2.0, 0.5, 25],
+        "mia": [2.0, 0.5, -25]
+      },
+      "do": [
+        {"who": "leo", "do": "face", "face": "love", "at": 0},
+        {"who": "mia", "do": "face", "face": "love", "at": 0},
+        {"who": "mia", "do": "hug", "to": "leo", "at": "w3"}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": 15, "at": 0},
+        {"on": "mia", "size": "medium", "height": "chest", "az": -15, "at": "w4"}
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "Click!",
+      "set": "park",
+      "place": {
+        "leo": [-2.2, 0.5, 20],
+        "mia": [2.2, 0.5, -20]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w0"},
+        {"who": "leo", "do": "face", "face": "joy", "at": 0},
+        {"who": "mia", "do": "face", "face": "love", "at": 0}
+      ],
+      "shots": [
+        {"on": "leo", "size": "medium", "height": "chest", "az": 10, "at": 0}
+      ],
+      "sfx": [["sparkle", "w0", 0.6]],
+      "life": [1, 0]
+    },
+    {
+      "text": "I snapped our first photo together\u2014and kept the camera.",
+      "set": "park",
+      "place": {
+        "leo": [-2.2, 0.5, 15],
+        "mia": [2.2, 0.5, -15]
+      },
+      "do": [
+        {"who": "leo", "do": "hold", "item": "camera", "at": 0, "until": "w8"},
+        {"who": "leo", "do": "face", "face": "joy", "at": 0},
+        {"who": "mia", "do": "face", "face": "love", "at": 0},
+        {"who": "mia", "do": "wave", "at": "w5"}
+      ],
+      "shots": [
+        {"on": "leo", "size": "wide", "height": "chest", "az": 15, "at": 0}
+      ],
+      "life": [1, 0]
+    }
+  ]
+}
