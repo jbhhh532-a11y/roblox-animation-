@@ -1,0 +1,19 @@
+{
+  "name": "rip",
+  "role": "copied from 7TH_Rip",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#f9f9f9",
+    "torso": "#f9f9f9",
+    "left_arm": "#f9f9f9",
+    "right_arm": "#f9f9f9",
+    "left_leg": "#f9f9f9",
+    "right_leg": "#f9f9f9"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    92378521480641
+  ],
+  "shirt": 11532708342,
+  "pants": 5823497319
+}
